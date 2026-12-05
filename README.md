@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**pandiansaravana018-cloudcom/pandiansaravana018-cloudcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm  Pon Saravana Pandian 👋
 
-Here are some ideas to get you started:
+### B.Tech Artificial Intelligence & Data Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a second-year student passionate about technology,
+programming, and solving real-world problems.
+
+### 🎯 Career Interests
+- Data Engineering
+- Machine Learning
+- Artificial Intelligence
+
+### 💻 Technologies I'm Learning
+- Python
+- SQL
+- Java
+- Git & GitHub
+- Linux
+
+### 📚 Currently Learning
+- Python Programming
+- Data Structures
+- SQL and Database Management
+- Machine Learning Fundamentals
+
+### 🚀 My Projects
+Coming soon! I'm building projects to improve my skills.
+
+### 🎓 Education
+B.Tech - Artificial Intelligence & Data Science
+
+### 📫 Connect With Me
+- GitHub: https://github.com/pandiansaravana018-cloudcom
+- LinkedIn: https://www.linkedin.com/in/pon-saravana-pandian-256682395/
